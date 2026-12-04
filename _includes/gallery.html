@@ -1,7 +1,12 @@
 {% comment %} Renders one competition's photos. Pass comp=the competition document. {% endcomment %}
 {% assign comp = include.comp %}
+{% comment %} Show in placing order: Winner, Second, Third, Highly commended, then anything else, keeping the form's order within each. {% endcomment %}
+{% assign placings = "Winner|Second place|Third place|Highly commended" | split: "|" %}
+{% assign ordered = "" | split: "" %}
+{% for p in placings %}{% for e in comp.entries %}{% if e.award == p %}{% assign ordered = ordered | push: e %}{% endif %}{% endfor %}{% endfor %}
+{% for e in comp.entries %}{% unless placings contains e.award %}{% assign ordered = ordered | push: e %}{% endunless %}{% endfor %}
 <div class="gallery" data-gallery="{{ comp.title | escape }}">
-  {% for e in comp.entries %}
+  {% for e in ordered %}
     {% if e.image and e.image != "" %}
     {% assign parts = "" | split: "" %}
     {% if e.focal_length and e.focal_length != "" %}{% assign parts = parts | push: e.focal_length %}{% endif %}
