@@ -78,7 +78,7 @@ body_class: home
 
 {% if comps.size > 0 %}
 {% assign latest = comps.first %}
-<section class="wrap home-section reveal">
+<section class="wrap home-section latest-results reveal">
   <div class="section-head">
     <div><p class="eyebrow">Latest results</p><h2>{{ latest.title }}</h2></div>
     <a class="more" href="{{ '/results/' | relative_url }}">All results →</a>

@@ -187,8 +187,8 @@ h1 em, h2 em, .statement em, .footer-name em, .hero-title em { font-weight: 400;
 .sw-caveat p { margin: 0; }
 .sw-caveat strong { color: var(--ink); }
 
-/* Results page on computers: one photo per row, Winner first, then Second, then Third */
+/* Results page and home Latest results on computers: one photo per row, Winner first, then Second, then Third */
 @media (min-width: 601px) {
-  .results .gallery { flex-direction: column; flex-wrap: nowrap; gap: 56px; }
-  .results .photo-open img { height: auto; max-height: min(72vh, 680px); }
+  .results .gallery, .latest-results .gallery { flex-direction: column; flex-wrap: nowrap; gap: 56px; }
+  .results .photo-open img, .latest-results .photo-open img { height: auto; max-height: min(72vh, 680px); }
 }
