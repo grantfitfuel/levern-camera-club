@@ -36,7 +36,7 @@ content:
         type: string
       - name: entries
         label: Photos
-        description: Add one item per photo. Drag to reorder; the first photo shows first.
+        description: Add one item per photo. The website shows them in placing order (Winner first), whatever order you add them in.
         type: object
         list: true
         fields:
