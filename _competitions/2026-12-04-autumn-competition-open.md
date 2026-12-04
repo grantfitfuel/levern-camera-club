@@ -4,7 +4,7 @@ date: 2026-12-02
 category: Seasonal
 entries:
   - image: /images/IMG_3080.jpeg
-    photographer: Deborah McPhail
+    photographer: "Deborah McPhail "
     award: Winner
     title: Rise Up
   - image: /images/IMG_3081.jpeg
