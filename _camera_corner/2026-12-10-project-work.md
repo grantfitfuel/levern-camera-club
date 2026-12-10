@@ -1,38 +1,16 @@
 ---
-title: "Project work: telling a story in a set of photographs"
+title: "Tips for project work: telling a story in pictures"
 date: 2026-12-10
 topic: Composition
-level: Intermediate
 order: 15
-summary: "How to choose a photography project, keep a set of pictures consistent, and order them so they tell a story together."
+summary: "Tips on how to choose a photography project, keep a set of pictures consistent, and order them so they tell a story together."
 challenge: "Choose a subject within twenty minutes of your home that you can return to at least four times. Write one sentence saying what the project is about. Over the next month, shoot it on four separate visits, then pick your best six photographs and put them in order as a story: an opening picture, a middle, and a closing picture. Lay them out side by side, find the one that does not belong, and replace it."
-quiz: |-
-  Q: What makes a good first project?
-  * A subject close to home that you can return to many times
-  - A once-in-a-lifetime trip abroad
-  - Whatever is fashionable on social media this month
-  - A subject you have never photographed and cannot easily reach
-
-  Q: Why write a one-sentence statement before you start?
-  * It tells you what belongs in the project and what does not
-  - Judges will not look at a set without one
-  - It replaces the need to edit the photographs
-
-  Q: Which of these does most to make a set look consistent?
-  * Keeping the same colour treatment, crop ratio and kind of light
-  - Using a different lens for every picture
-  - Mixing colour and black and white for variety
-
-  Q: Your set includes one superb photograph that does not fit the story. What should you do?
-  * Leave it out and keep it for another use
-  - Put it first, because it is the strongest
-  - Edit it heavily until it matches
 ---
 A single photograph has to say everything in one frame. A project gives you more room. Six, ten or twenty pictures can show change over time, the character of a place, or a side of a subject that no one picture could hold.
 
 Project work also makes you a better photographer. Returning to the same subject again and again forces you past the obvious picture, and you start to see the light, the seasons and the small details that a single visit misses.
 
-## In brief
+## The tips in brief
 
 - **Choose:** a subject you care about and can return to often
 - **Define:** one sentence that says what the project is about
@@ -80,7 +58,7 @@ The statement can change as you go. Projects often turn out to be about somethin
 Consistency is what makes a set of photographs read as one piece of work rather than a collection of separate pictures. Decide these things early and stick to them across the whole project:
 
 - **Colour or black and white.** Mixing the two in one set almost always looks unplanned. Choose one.
-- **Colour treatment.** Keep white balance, saturation and contrast in a similar range. A preset or copied settings can help here (see the lesson on presets and a consistent look), then fine-tune each picture by hand.
+- **Colour treatment.** Keep white balance, saturation and contrast in a similar range. A preset or copied settings can help here (see the presets and a consistent look page), then fine-tune each picture by hand.
 - **Crop ratio.** Use one shape for the whole set, such as 3:2 or 4:5. A mix of square, wide and tall frames looks untidy when the pictures sit side by side.
 - **Light and mood.** Soft overcast light and harsh midday sun feel very different. If most of the set is quiet and soft, one bright, contrasty picture will jump out.
 - **Viewpoint and lens.** A similar camera height and a small range of focal lengths keep the set looking like one way of seeing.
