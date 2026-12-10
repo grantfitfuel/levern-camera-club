@@ -2,7 +2,7 @@
 title: "Symmetry and patterns"
 date: 2026-11-12
 topic: Composition
-order: 11
+order: 31
 diagram: symmetry
 summary: "Reflections, repeating shapes and perfect balance. When to centre everything, and why breaking a pattern is often the photograph."
 challenge: "Find a symmetrical subject, such as a doorway, a bridge or a reflection. Centre it exactly using the grid and the level, then check both edges in playback. Next, find a repeating pattern such as windows, posts or boats, fill the frame with it, and wait for or find one thing that breaks it."

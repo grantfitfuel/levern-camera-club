@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/export/
 course_step: 10
-order: 69
+order: 89
 level: Beginner
 summary: "The last step is getting the right file out: the right size, colour space and name for wherever it is going."
 challenge: "Create two export presets in Lightroom Classic: one for club competitions and one for social media. Export the same photograph with each and compare the files' sizes and pixel dimensions."

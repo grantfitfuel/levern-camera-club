@@ -2,7 +2,7 @@
 title: "Where to put the horizon"
 date: 2026-11-12
 topic: Composition
-order: 8
+order: 28
 diagram: horizon
 summary: "High, low or dead centre. Where the horizon sits decides whether a photograph is about the land or the sky."
 challenge: "Find one open view and take three photographs from the same spot: horizon on the lower third, on the upper third and through the middle. Use the electronic level for all three. At home, decide which tells the story best, and check whether any trees or buildings at the edges started to lean when you tilted."

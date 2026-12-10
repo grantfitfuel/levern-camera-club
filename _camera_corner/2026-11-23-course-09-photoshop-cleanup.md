@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/photoshop-cleanup/
 course_step: 9
-order: 68
+order: 88
 level: Intermediate
 summary: "Remove distractions and shape the light by hand, without ever touching the original pixels."
 challenge: "In Photoshop, remove three small distractions on an empty layer with the Spot Healing Brush. Then add a 50% grey Overlay layer and dodge and burn gently. Hide both layers to compare. Has the photograph improved, or just changed?"

@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: GIMP
 permalink: /camera-corner/editing-tips/gimp/layers-and-cleanup/
 course_step: 2
-order: 101
+order: 121
 level: Intermediate
 summary: "Remove distractions on a separate layer, paint adjustments into one area with a layer mask, dodge and burn, and export at the right size."
 challenge: "Remove three small distractions on a new layer with the Heal tool. Add an Overlay layer and dodge and burn gently. Then export a 2000 pixel JPEG and check its size."

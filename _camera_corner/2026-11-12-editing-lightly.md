@@ -2,7 +2,7 @@
 title: "Editing lightly"
 date: 2026-11-12
 topic: Editing
-order: 28
+order: 48
 summary: "Editing is not cheating, and it does not have to take hours. A few small adjustments bring a photograph back to what you saw."
 challenge: "Edit one photograph using only the first five steps on the list, in order. Then compare it with a version you have edited before and see which you prefer. Use the backslash key to check before and after, and press J to check for clipping."
 quiz: |-

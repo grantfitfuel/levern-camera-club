@@ -2,7 +2,7 @@
 title: "Minimalism"
 date: 2026-11-12
 topic: Composition
-order: 12
+order: 32
 diagram: space
 summary: "One subject, a lot of empty space and nothing else. Minimalism is the art of taking things out until the picture breaks, then putting one back."
 challenge: "Make a photograph with one subject taking up less than a tenth of the frame. Check every edge before you press the shutter. If the space is bright, add exposure compensation and check the histogram, then take a second version with the subject a different size."

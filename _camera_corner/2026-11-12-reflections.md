@@ -2,7 +2,7 @@
 title: "Reflections"
 date: 2026-11-12
 topic: Composition
-order: 14
+order: 34
 diagram: reflect
 summary: "Still water, puddles, wet sand and glass give you the same subject twice. Get low, wait for calm, and focus on the reflection, not the surface."
 challenge: "After rain, find one puddle with something tall behind it. Take the same subject three ways: from standing height, with the camera a few centimetres above the water, and with the reflection alone cropped tight and flipped upside down afterwards. Focus on the reflected subject each time."

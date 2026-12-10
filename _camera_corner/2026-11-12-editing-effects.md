@@ -2,7 +2,7 @@
 title: "Editing effects"
 date: 2026-11-12
 topic: Editing
-order: 32
+order: 52
 summary: "Glow, dodging and burning, vignettes, colour grading and grain. Optional effects that can lift the right photograph, as long as nobody notices them."
 challenge: "Choose one photograph you have already edited lightly. Add one effect from this lesson, no more, at the starting value in the list. Then halve it. Leave it overnight, compare all three versions with the backslash key, and keep the one where you notice the picture before the effect."
 quiz: |-

@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: darktable
 permalink: /camera-corner/editing-tips/darktable/editing-order/
 course_step: 2
-order: 96
+order: 116
 level: Intermediate
 summary: "darktable's modern 'scene-referred' way of working, step by step: exposure, tone mapping, white balance, then colour and detail."
 challenge: "Edit one landscape using only these modules in order: crop, lens correction, exposure, color calibration, your tone mapper, tone equalizer and color balance rgb. Switch each off and on with its power button to see what it did."

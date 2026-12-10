@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/import-and-organise/
 course_step: 3
-order: 62
+order: 82
 level: Beginner
 summary: "Set up the catalog once, import the same way every time, and you will always find a photograph again."
 challenge: "Create an import preset that copies photographs into a dated folder, adds your copyright and a couple of general keywords. Use it for your next card. Then check that your catalog backs up automatically, and that your photographs themselves are backed up somewhere else."

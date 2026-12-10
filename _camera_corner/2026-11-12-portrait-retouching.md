@@ -2,7 +2,7 @@
 title: "Portrait retouching"
 date: 2026-11-12
 topic: Editing
-order: 38
+order: 58
 summary: "Light, respectful retouching that keeps skin looking like skin. Remove what is temporary, keep what is theirs, and ask first."
 challenge: "Retouch one portrait in three passes, using only the starting values. First, a facial skin mask with Texture at minus 15. Second, an iris and pupil mask with Exposure at +0.2. Third, remove only temporary blemishes. Compare with the original using the backslash key, then check at 100 percent that the pores are still there. If you can, show the person both versions."
 quiz: |-

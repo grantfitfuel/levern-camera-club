@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/pick-your-best/
 course_step: 4
-order: 63
+order: 83
 level: Beginner
 summary: "Before editing anything, sort the keepers from the rest. A quick, honest cull saves more time than any preset."
 challenge: "Take your last shoot and cull it in two passes: flag picks with P on the first pass, then give your picks stars on the second. Edit only the five-star photographs. How many did you end up with?"

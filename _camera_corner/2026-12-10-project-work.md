@@ -2,7 +2,7 @@
 title: "Tips for project work: telling a story in pictures"
 date: 2026-12-10
 topic: Composition
-order: 15
+order: 35
 summary: "Tips on how to choose a photography project, keep a set of pictures consistent, and order them so they tell a story together."
 challenge: "Choose a subject within twenty minutes of your home that you can return to at least four times. Write one sentence saying what the project is about. Over the next month, shoot it on four separate visits, then pick your best six photographs and put them in order as a story: an opening picture, a middle, and a closing picture. Lay them out side by side, find the one that does not belong, and replace it."
 ---

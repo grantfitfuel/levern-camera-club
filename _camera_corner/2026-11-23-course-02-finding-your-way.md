@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/finding-your-way/
 course_step: 2
-order: 61
+order: 81
 level: Beginner
 summary: "Where everything is in Lightroom Classic, Photoshop and Lightroom on a phone, and how to use a slider, a panel and a tool. Read this first if the screens look baffling."
 challenge: "Open Lightroom Classic and find each of these without looking back at the lesson: the Develop module, the Basic panel, the History panel and the Crop tool. Move the Exposure slider, then double-click the word Exposure to reset it. Then do the same in Lightroom on your phone."

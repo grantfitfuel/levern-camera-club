@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Luminar
 permalink: /camera-corner/editing-tips/luminar/masks-and-export/
 course_step: 2
-order: 91
+order: 111
 level: Intermediate
 summary: "Apply any tool to just part of the photograph, remove distractions, and export the finished file."
 challenge: "Use Mask AI to darken just the sky with the Develop tool. Remove one distraction with GenErase. Then export a 2000 pixel sRGB JPEG."

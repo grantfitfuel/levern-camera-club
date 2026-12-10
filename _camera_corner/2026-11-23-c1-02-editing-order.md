@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Capture One
 permalink: /camera-corner/editing-tips/capture-one/editing-order/
 course_step: 2
-order: 81
+order: 101
 level: Beginner
 summary: "Work from the foundations up: profile and lens, crop, white balance, exposure, then colour and detail."
 challenge: "Edit one landscape using only the order in this lesson. Then make a new variant (Image menu, New Variant) and try a different white balance on the copy. Compare them side by side and keep the better one."

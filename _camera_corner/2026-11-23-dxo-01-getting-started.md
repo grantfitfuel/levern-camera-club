@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: DxO PhotoLab
 permalink: /camera-corner/editing-tips/dxo-photolab/getting-started/
 course_step: 1
-order: 85
+order: 105
 level: Beginner
 summary: "DxO PhotoLab is a RAW editor known for its lens corrections and outstanding noise reduction. How it is laid out and how to start."
 challenge: "Point PhotoLab at a folder of RAW files and let it download the optics modules for your lenses. Compare one photograph with and without DxO's default corrections using the before and after button."

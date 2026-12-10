@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/lightroom-mobile/
 course_step: 7
-order: 66
+order: 86
 level: Beginner
 summary: "Lightroom (the cloud version) works the same way on a phone, a tablet, a computer and in a web browser, and it can sync with Lightroom Classic."
 challenge: "Sync one collection from Lightroom Classic, then edit one of its photographs on your phone. Open Classic again and check the edit has arrived. If you only use your phone, edit a photograph in Lightroom using the panels in the order shown here."

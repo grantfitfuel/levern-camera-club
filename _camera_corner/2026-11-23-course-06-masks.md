@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/masks/
 course_step: 6
-order: 65
+order: 85
 level: Intermediate
 summary: "Global edits change the whole photograph. Masks change one part: a sky, a face, a path of light. This is where an edit starts to look considered."
 challenge: "Pick a landscape. Use Select Sky to darken the sky a little, then use a Radial Gradient to lift the exposure gently on your main subject. Turn on the overlay to check each mask, then compare before and after."

@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: DxO PhotoLab
 permalink: /camera-corner/editing-tips/dxo-photolab/local-and-export/
 course_step: 3
-order: 87
+order: 107
 level: Intermediate
 summary: "Control points, gradients, AI masks and the repair tool, then exporting a finished JPEG or a clean DNG for Lightroom."
 challenge: "Use a control point to lift the brightness of your main subject, and a graduated filter to darken the sky. Then export one JPEG for a competition and one DNG to finish in another program."

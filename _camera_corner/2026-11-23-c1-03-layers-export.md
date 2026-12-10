@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Capture One
 permalink: /camera-corner/editing-tips/capture-one/layers-and-export/
 course_step: 3
-order: 82
+order: 102
 level: Intermediate
 summary: "Local edits in Capture One are done on layers, each with its own mask. Then export with a process recipe."
 challenge: "Add a layer, draw a linear gradient over the sky and darken it a little. Add a second layer with an AI subject mask and lift its exposure slightly. Then set up a process recipe for club competitions and export the result."

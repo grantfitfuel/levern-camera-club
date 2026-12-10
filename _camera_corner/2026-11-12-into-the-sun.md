@@ -2,7 +2,7 @@
 title: "Shooting into the sun"
 date: 2026-11-12
 topic: Light
-order: 21
+order: 41
 summary: "Turn round and face the light. Silhouettes, sunstars and glowing edges, and how to expose them without flare, blown skies or harm to your eyes."
 challenge: "An hour before sunset, find a tree or post against the sky. Compose on the screen, set f/16 and tuck the sun just behind its edge. Take a bracket of three frames two stops apart, then a frame with your fingertip over the sun. Compare the star, the flare and the exposures at home."
 quiz: |-

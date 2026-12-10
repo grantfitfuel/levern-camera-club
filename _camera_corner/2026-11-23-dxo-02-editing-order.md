@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: DxO PhotoLab
 permalink: /camera-corner/editing-tips/dxo-photolab/editing-order/
 course_step: 2
-order: 86
+order: 106
 level: Beginner
 summary: "Geometry, light, colour, then detail and noise. Where each tool is and what it does."
 challenge: "Take a high ISO photograph from an indoor evening or night shoot. Edit it in the order here, then try DeepPRIME XD noise reduction and compare a 100% crop with and without it."

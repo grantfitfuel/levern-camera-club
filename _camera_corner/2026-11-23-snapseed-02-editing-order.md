@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Snapseed
 permalink: /camera-corner/editing-tips/snapseed/editing-order/
 course_step: 2
-order: 71
+order: 91
 level: Beginner
 summary: "Crop, straighten, tone, colour, then the small local touches. The order and the tools to use at each stage."
 challenge: "Take a landscape and darken just the sky with the Brush tool's Exposure setting at −0.3. Then remove one small distraction with Healing. Compare with the original by pressing and holding."

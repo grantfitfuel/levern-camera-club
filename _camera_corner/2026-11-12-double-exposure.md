@@ -2,7 +2,7 @@
 title: "Double exposure"
 date: 2026-11-12
 topic: Technique
-order: 41
+order: 61
 summary: "Two photographs in one frame: a silhouette filled with forest, a city inside a shape. How to make one in camera and in Photoshop."
 challenge: "Make one silhouette double exposure in camera. Ask someone to stand in profile against an overcast sky, or use a tree. Expose the sky bright so it turns white, set Bright or Lighten mode, then add a second frame of branches or leaves. Take at least ten attempts, moving the second frame each time, and keep the one where the shape still reads clearly."
 quiz: |-

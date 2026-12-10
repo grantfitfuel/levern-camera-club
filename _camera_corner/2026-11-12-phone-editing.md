@@ -2,7 +2,7 @@
 title: "Editing on a phone"
 date: 2026-11-12
 topic: Editing
-order: 37
+order: 57
 summary: "The editor on your phone and the Lightroom mobile app can finish most pictures. Edit in the shade, at half brightness, and save at full size."
 challenge: "Take one photograph on your phone of a scene with a bright sky and dark foreground. If your phone offers RAW, take a second frame in RAW. Edit both, in the shade with the screen at around half and night mode off, using only straighten, exposure, highlights, shadows and warmth. Save at full size and compare them on a larger screen the next day."
 quiz: |-

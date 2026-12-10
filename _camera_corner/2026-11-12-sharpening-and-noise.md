@@ -2,7 +2,7 @@
 title: "Sharpening and noise"
 date: 2026-11-12
 topic: Editing
-order: 31
+order: 51
 summary: "Where noise comes from, how to remove it with Denoise or the sliders, how to sharpen without halos, and the order to do it in."
 challenge: "Take a photograph shot at ISO 3200 or higher. Make two versions: one with only the manual Luminance slider at 25, and one using Denoise at 50. Sharpen both with the same settings, holding Alt or Option on the Masking slider until the sky or background is black. Compare them at 100 percent and note which keeps more fine detail."
 quiz: |-

@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Luminar
 permalink: /camera-corner/editing-tips/luminar/getting-started/
 course_step: 1
-order: 90
+order: 110
 level: Beginner
 summary: "Luminar (formerly Luminar Neo) leans on AI to do a lot with a few sliders. How to add photographs, where the tools are, and an editing order that keeps it natural."
 challenge: "Edit one photograph twice: once with Enhance AI alone, once with Develop, Structure AI and Color done by hand. Which looks more natural? Use the before and after slider to compare."

@@ -2,7 +2,7 @@
 title: "Long exposure"
 date: 2026-11-12
 topic: Technique
-order: 24
+order: 44
 summary: "Leave the shutter open for seconds or minutes and the moving world disappears. Water turns to mist, clouds to streaks, traffic to ribbons of light."
 challenge: "Find moving water. Take the same composition at 1/125 s, 1 s and 30 s (use an ND filter if it is bright), and compare how the water changes."
 quiz: |-

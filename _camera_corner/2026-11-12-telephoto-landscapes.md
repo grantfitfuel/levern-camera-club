@@ -2,7 +2,7 @@
 title: "Telephoto landscapes"
 date: 2026-11-12
 topic: Technique
-order: 23
+order: 43
 summary: "Landscapes are not only for wide-angle lenses. A long lens picks one shape out of a big view and stacks distant layers on top of each other."
 challenge: "Go somewhere you would normally shoot wide. Take the longest lens you own and make three photographs that each show only one thing. For one of them, take the same framing from two positions, one near and one far back, zooming to keep the subject the same size, and compare the background."
 quiz: |-

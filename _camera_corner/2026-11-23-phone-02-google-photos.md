@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Phone photo apps
 permalink: /camera-corner/editing-tips/phone-photo-apps/google-photos/
 course_step: 2
-order: 106
+order: 126
 level: Beginner
 summary: "Google Photos comes on most Android phones and is free on iPhone too. Where its editing tools are and how to use them well."
 challenge: "Edit one photograph with Crop, then the Adjust sliders in the order shown. Save it as a copy and compare the two versions side by side."

@@ -2,7 +2,7 @@
 title: "Seascapes"
 date: 2026-11-12
 topic: Genres
-order: 45
+order: 65
 summary: "Waves, tides and wet rock. Read the sea before you shoot it, time the picture to the water, and keep yourself and your kit safe from it."
 challenge: "Check the tide table and pick a rocky shore on a falling tide. Watch three sets of waves before you set up. Then take the same composition at 1/500 s, 1/8 s and 1/2 s, firing each as a wave draws back, and compare how the water reads."
 quiz: |-

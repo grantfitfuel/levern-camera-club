@@ -2,7 +2,7 @@
 title: "City breaks"
 date: 2026-11-12
 topic: Genres
-order: 48
+order: 68
 summary: "Two or three days, a lot of famous places and no time to wait for the light. Travel light, plan around the sun, and look beyond the postcard."
 challenge: "On your next city break, write a shot list with two landmarks, five details, three people pictures and one night view. Photograph one landmark at sunrise and again at midday from the same spot, then compare the light and the crowds."
 quiz: |-

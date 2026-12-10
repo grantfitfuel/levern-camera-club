@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Snapseed
 permalink: /camera-corner/editing-tips/snapseed/getting-started/
 course_step: 1
-order: 70
+order: 90
 level: Beginner
 summary: "Google's free phone editor is small, quick and surprisingly capable. How to open a photograph, use a tool and save the result."
 challenge: "Open a recent phone photograph in Snapseed. Use only Crop, then Tune Image, then Details. Export a copy and compare it with the original side by side in your photo gallery."

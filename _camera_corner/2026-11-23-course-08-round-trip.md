@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/round-trip/
 course_step: 8
-order: 67
+order: 87
 level: Intermediate
 summary: "Do most of the work in Lightroom. When you need layers, careful retouching or to combine photographs, send it to Photoshop and bring it back."
 challenge: "Send one Lightroom edit to Photoshop. Add a Curves adjustment layer, invert its mask, and paint it in over one area with a soft white brush at low opacity. Save, close, and find the -Edit file next to the original in Lightroom."

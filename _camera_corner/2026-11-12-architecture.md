@@ -2,7 +2,7 @@
 title: "Architecture"
 date: 2026-11-12
 topic: Genres
-order: 42
+order: 62
 summary: "Buildings do not move and the light on them is predictable, which makes architecture the most patient subject there is. The hard part is the lines."
 challenge: "Choose one building. Photograph it straight on with the camera level, then from close by looking steeply up. Avoid anything in between. Check the straight-on frame against the grid before you leave."
 quiz: |-

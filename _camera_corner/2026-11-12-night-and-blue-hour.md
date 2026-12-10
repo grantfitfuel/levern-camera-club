@@ -2,7 +2,7 @@
 title: "Night and blue hour in cities"
 date: 2026-11-12
 topic: Light
-order: 20
+order: 40
 summary: "Cities come alive after sunset. For a short time the sky and the street lights balance perfectly, and that window is worth planning around."
 challenge: "Pick one city view. Photograph it every ten minutes from sunset until the sky is black, noting the shutter speed each time. Then compare which frame has the best balance between sky and lights."
 quiz: |-

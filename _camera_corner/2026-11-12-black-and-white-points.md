@@ -2,7 +2,7 @@
 title: "Black and white points"
 date: 2026-11-12
 topic: Editing
-order: 29
+order: 49
 summary: "The quickest way to make a flat photograph look finished: set the brightest tone to white and the darkest to black. Then use the same controls for punch or a soft, matte look."
 challenge: "Choose five photographs that look slightly flat. On each, hold Shift and double-click the Whites slider, then the Blacks slider, and note the values Lightroom chose. Then redo one by hand, holding Alt or Option as you drag, and compare. Finish one of the five with a gentle matte look from the Tone Curve and decide whether it suits it."
 quiz: |-

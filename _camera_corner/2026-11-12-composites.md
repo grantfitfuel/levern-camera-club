@@ -2,7 +2,7 @@
 title: "Composites and sky replacement"
 date: 2026-11-12
 topic: Editing
-order: 39
+order: 59
 summary: "Blending frames from one moment is one thing. Dropping in a sky from another day is another. How to match the light, and how to be straight about it."
 challenge: "Find one photograph with a dull sky and look at its shadows. Note which side the sun was on and how high it was. Then look through your own photographs for a sky that matches both. Try Edit > Sky Replacement with it, output to new layers, and check every edge at 100 percent. Keep the result only if the light on the ground matches the sky, and caption it as a composite."
 quiz: |-

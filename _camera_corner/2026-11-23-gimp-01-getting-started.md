@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: GIMP
 permalink: /camera-corner/editing-tips/gimp/getting-started/
 course_step: 1
-order: 100
+order: 120
 level: Beginner
 summary: "GIMP is the free, open source answer to Photoshop. How to install it, find your way around, and make basic tonal and colour corrections."
 challenge: "Open a JPEG in GIMP. Make a Curves adjustment, then open it again from the Layers panel and change it. Export the result as a JPEG with a new name, keeping the original."

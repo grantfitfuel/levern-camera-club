@@ -2,7 +2,7 @@
 title: "Found details"
 date: 2026-11-12
 topic: Genres
-order: 50
+order: 70
 summary: "Street art, signs, worn surfaces and the small things everyone walks past. Slow down, get close, and let a detail carry the whole picture."
 challenge: "Walk one short street three times in an hour: once looking ahead, once looking down, once looking up. Photograph five details, at least one flat piece shot square-on with parallel edges, and at least one with a little surrounding wear left in."
 quiz: |-

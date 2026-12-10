@@ -2,7 +2,7 @@
 title: "Exporting for screen and print"
 date: 2026-11-12
 topic: Editing
-order: 36
+order: 56
 summary: "The same edit can look right on one screen and wrong everywhere else. Choose the size, colour space and sharpening for where the photograph is going."
 challenge: "Choose one photograph and make two exports from it: one at Long Edge 2048 for the web and one cropped to 4:5 at Long Edge 1350 for Instagram, both in sRGB with location removed. Save each as an export preset. Then work out the largest print the full-size file makes at 300 ppi and at 200 ppi, and write the sums down."
 quiz: |-

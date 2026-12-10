@@ -2,7 +2,7 @@
 title: "Composing a landscape"
 date: 2026-11-12
 topic: Composition
-order: 13
+order: 33
 summary: "A wide view rarely works on its own. Give the eye a way in, a place to rest and a reason to stay."
 challenge: "At your next view, take one photograph as you first see it. Then get low with something close to the lens, focus at the hyperfocal distance for your focal length, and take a second. Magnify both foregrounds in playback and compare the two."
 quiz: |-

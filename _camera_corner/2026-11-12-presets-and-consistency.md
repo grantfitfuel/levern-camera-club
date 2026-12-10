@@ -2,7 +2,7 @@
 title: "Presets and a consistent look"
 date: 2026-11-12
 topic: Editing
-order: 35
+order: 55
 summary: "A preset saves slider settings so a set of photographs starts from the same place. It is a starting point, not a finished edit."
 challenge: "Edit one photograph lightly and save it as a preset that leaves out White Balance, Exposure, Crop, masks and spot removal. Apply it to five photographs taken on the same day, then set White Balance and Exposure for each one by hand. View all six in Survey view, find the one that stands out, and bring it into line."
 quiz: |-

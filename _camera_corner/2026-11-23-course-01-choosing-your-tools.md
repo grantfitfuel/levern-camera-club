@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/choosing-your-tools/
 course_step: 1
-order: 60
+order: 80
 level: Beginner
 summary: "Three Adobe apps that overlap and confuse everyone. What each one is for, and a simple way to use them together."
 challenge: "Write down where your photographs live today: which computer, which drives, which phone. Then decide which app will be your main library, and which you will use only now and then. Keep the note; tip 3 builds on it."

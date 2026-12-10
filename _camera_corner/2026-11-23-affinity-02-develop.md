@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Affinity
 permalink: /camera-corner/editing-tips/affinity/develop/
 course_step: 2
-order: 76
+order: 96
 level: Beginner
 summary: "The Develop studio is Affinity's RAW processor. Set exposure, white balance and lens corrections here, before any layer work."
 challenge: "Open a RAW file. Correct the white balance, recover the highlights, add lens corrections and a little sharpening. Then use the split before and after view to check you have improved it."

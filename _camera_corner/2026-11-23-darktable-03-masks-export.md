@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: darktable
 permalink: /camera-corner/editing-tips/darktable/masks-and-export/
 course_step: 3
-order: 97
+order: 117
 level: Intermediate
 summary: "Every darktable module can be applied to part of the photograph with a mask. Then clean up with retouch and export a JPEG."
 challenge: "Add a second instance of the exposure module, mask it with a drawn gradient over the sky and darken it slightly. Remove a dust spot with retouch, then export a 2000 pixel sRGB JPEG."

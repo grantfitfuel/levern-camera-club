@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Capture One
 permalink: /camera-corner/editing-tips/capture-one/getting-started/
 course_step: 1
-order: 80
+order: 100
 level: Beginner
 summary: "Capture One is a powerful alternative to Lightroom, loved for its colour and its tethered shooting. How it is laid out, and how to get your photographs in."
 challenge: "Create a catalog, import one memory card into dated folders, and give your best five photographs five stars. Then find the Exposure tool and the Process Recipes tool, so you know where they live before you need them."

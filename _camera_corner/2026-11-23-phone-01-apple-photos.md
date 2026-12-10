@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Phone photo apps
 permalink: /camera-corner/editing-tips/phone-photo-apps/apple-photos/
 course_step: 1
-order: 105
+order: 125
 level: Beginner
 summary: "The editor already on every iPhone, iPad and Mac is better than most people realise. Where the tools are and an order to use them in."
 challenge: "Edit one iPhone photograph using only Crop, then Exposure, Highlights, Shadows and Warmth. Copy the edit and paste it onto two more photographs from the same scene."

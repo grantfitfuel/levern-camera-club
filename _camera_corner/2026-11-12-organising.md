@@ -2,7 +2,7 @@
 title: "Organising and backing up"
 date: 2026-11-12
 topic: Editing
-order: 27
+order: 47
 summary: "Import with care, cull quickly, label what you keep, and hold three copies of every photograph on three different storage points, one of them away from home."
 challenge: "Take your most recent shoot. Cull it in two passes: a quick Loupe pass with X to reject, then a Survey pass with P to pick. Give your best five photographs four or five stars and add three keywords to the whole shoot. Then list every place a copy of those files exists. If the list is shorter than three, or every copy is in the same building, fix that before your next shoot."
 quiz: |-

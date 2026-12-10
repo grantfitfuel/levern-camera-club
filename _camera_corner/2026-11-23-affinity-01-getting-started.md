@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Affinity
 permalink: /camera-corner/editing-tips/affinity/getting-started/
 course_step: 1
-order: 75
+order: 95
 level: Beginner
 summary: "Affinity, now owned by Canva, is a free Photoshop alternative for Windows, Mac and iPad. What it is, how to get it and how the screen is laid out."
 challenge: "Install Affinity, open one RAW and one JPEG photograph, and notice how the studio changes between them. Find the Layers panel and the History panel before you start editing."

@@ -2,7 +2,7 @@
 title: "Leading lines"
 date: 2026-11-12
 topic: Composition
-order: 9
+order: 29
 diagram: lines
 summary: "Roads, walls, rivers and shorelines can walk the eye straight to your subject. Find the line first, then the point it leads to."
 challenge: "Find a path, wall or shoreline. Photograph it from head height, then from knee height with your widest lens, then from further back with your longest lens. Compare how strongly each version pulls you in, and where the eye ends up."

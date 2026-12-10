@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Adobe
 permalink: /camera-corner/editing-tips/adobe/global-edits/
 course_step: 5
-order: 64
+order: 84
 level: Beginner
 summary: "Work down the Develop panels in a sensible order: fix the foundations, set the tones, then the colour, and finish with detail."
 challenge: "Edit one photograph using only the order in this lesson, writing down each step as you go. Then press the backslash key to see the before version, and again to return to your edit. Did any step make it worse? Undo that one."

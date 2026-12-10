@@ -2,7 +2,7 @@
 title: "Planning a photography trip"
 date: 2026-11-12
 topic: Light
-order: 22
+order: 42
 summary: "Good light is mostly luck, but you can tip the odds. Time, weather and a bit of homework put you in the right place when it happens."
 challenge: "Use a sun-position app, such as PhotoPills or The Photographer's Ephemeris, to find tomorrow's golden hour for a place within an hour of home. Work out your leaving time backwards from the start of the light, including the walk in. Go, arrive twenty minutes early, and stay until it ends."
 quiz: |-

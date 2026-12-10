@@ -2,8 +2,8 @@
 title: "Reading the light"
 date: 2026-11-12
 topic: Light
-order: 3
-start_here: 3
+order: 23
+start_here: 9
 diagram: lightdir
 summary: "The same hill looks completely different at seven in the morning and two in the afternoon. Learn to see the light before you look for a subject."
 challenge: "Pick one view near home. Photograph it at sunrise, at midday and at sunset on the same day, from the same spot. Each time, note the direction of the light and the length of the shadows, then compare the three pictures."

@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: Affinity
 permalink: /camera-corner/editing-tips/affinity/layers-and-export/
 course_step: 3
-order: 77
+order: 97
 level: Intermediate
 summary: "Adjustment layers, masks, clean-up and dodge and burn in the Pixel studio, then exporting the finished JPEG."
 challenge: "Add a Curves adjustment layer and paint it into one area only. Remove one distraction with the Inpainting Brush on a new layer. Export a 2000 pixel sRGB JPEG and check its size."

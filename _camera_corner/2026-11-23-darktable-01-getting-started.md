@@ -4,7 +4,7 @@ date: 2026-11-23
 topic: darktable
 permalink: /camera-corner/editing-tips/darktable/getting-started/
 course_step: 1
-order: 95
+order: 115
 level: Beginner
 summary: "darktable is a free, open source alternative to Lightroom for Windows, Mac and Linux. Powerful, but laid out differently. Here is how to find your way."
 challenge: "Install darktable, add one folder of photographs to the library, and rate them with stars. Open one in the darkroom, find the exposure module with the search box, and reset it by double-clicking its name."

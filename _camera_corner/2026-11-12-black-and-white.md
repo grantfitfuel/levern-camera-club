@@ -2,7 +2,7 @@
 title: "Black and white"
 date: 2026-11-12
 topic: Technique
-order: 26
+order: 46
 summary: "Take the colour away and a photograph is only light, shadow, shape and texture. Some pictures get stronger. Some fall apart."
 challenge: "Spend one walk shooting only black and white. Set the camera to monochrome so you see in tone, and keep the RAW files. At home, convert your best frame twice: once straight, and once using the mix sliders to separate two areas that went the same grey. Compare them."
 quiz: |-

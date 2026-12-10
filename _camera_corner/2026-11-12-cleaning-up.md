@@ -2,7 +2,7 @@
 title: "Cleaning up a photograph"
 date: 2026-11-12
 topic: Editing
-order: 30
+order: 50
 summary: "Sensor dust, distractions, colour fringes and leaning lines. How to fix them in Lightroom and Photoshop so nobody notices, and when you should not remove anything at all."
 challenge: "Find a photograph taken at f/11 or smaller with a plain sky. Turn on Visualize Spots and count the dust spots. Remove them, then sync the fixes to three other frames from the same day and check each one at 100 percent. Note how many synced fixes needed moving."
 quiz: |-
