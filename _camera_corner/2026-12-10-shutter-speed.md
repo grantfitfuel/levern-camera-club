@@ -6,7 +6,7 @@ level: Beginner
 order: 5
 start_here: 5
 summary: "How shutter speed controls movement in a photo, with starting speeds for sport, pets, birds, water and panning."
-challenge: "Find something that moves at a steady pace, such as traffic, a river or people walking. In Shutter Priority, photograph it at 1/1000, 1/250, 1/60, 1/15 and 1/4 (resting the camera on something for the slow speeds). Pick the one you like best and note why."
+challenge: "Find something that moves at a steady pace, such as traffic, a river or people walking. In Shutter Priority (S or Tv), photograph it at 1/1000, 1/250, 1/60, 1/15 and 1/4 (resting the camera on something for the slow speeds). Pick the one you like best and note why."
 ---
 The shutter speed is how long the camera's sensor is exposed to light. It decides whether movement in your photo looks frozen or blurred, and it is the main cause of blur from shaky hands.
 
@@ -23,7 +23,7 @@ On the camera, **250** usually means 1/250 second. A speed followed by a mark li
 
 ## Freezing movement
 
-Starting points, in Shutter Priority:
+Starting points, in Shutter Priority (S or Tv):
 
 - **People walking:** 1/250
 - **Children and pets playing:** 1/500

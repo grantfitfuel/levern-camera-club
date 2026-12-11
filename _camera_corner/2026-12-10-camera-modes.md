@@ -1,5 +1,5 @@
 ---
-title: "Camera modes: Auto, P, A, S and M"
+title: "Camera modes: Auto, P, A (Av), S (Tv) and M"
 date: 2026-12-10
 topic: Camera basics
 level: Beginner
@@ -17,9 +17,9 @@ Most cameras have a dial or menu with letters on it. They decide how much the ca
 - **A or Av (Aperture Priority):** you choose the aperture, the camera sets the shutter speed
 - **S or Tv (Shutter Priority):** you choose the shutter speed, the camera sets the aperture
 - **M (Manual):** you choose both
-- Aperture Priority is the best next step for most people
+- Aperture Priority (A or Av) is the best next step for most people
 
-The letters differ slightly between makes. Canon uses **Av** and **Tv**. Nikon, Sony, Panasonic and Olympus/OM System use **A** and **S**. Some Fujifilm cameras have no mode dial at all: you set the aperture ring and shutter speed dial to A (automatic) or to a number, and the combination gives you the same four modes.
+The letters differ slightly between makes. Canon and Pentax use **Av** (aperture value) and **Tv** (time value). Nikon, Sony, Panasonic and Olympus/OM System use **A** and **S**. Some Fujifilm cameras have no mode dial at all: you set the aperture ring and shutter speed dial to A (automatic) or to a number, and the combination gives you the same four modes.
 
 ## Auto and scene modes
 
