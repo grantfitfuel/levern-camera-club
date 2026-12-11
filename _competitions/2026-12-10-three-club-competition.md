@@ -8,3 +8,5 @@ Levern, Beith and Gryffe Camera Clubs met at Beith Camera Club. The subjects wer
 1. **Levern Camera Club** (winners)
 2. Beith Camera Club
 3. Gryffe Camera Club
+
+Thank you to Beith Camera Club for their warm hospitality in hosting the evening.
