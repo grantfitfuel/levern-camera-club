@@ -77,7 +77,8 @@ body_class: home
 </section>
 
 {% if comps.size > 0 %}
-{% assign latest = comps.first %}
+{% assign latest = nil %}{% for c in comps %}{% if c.entries and c.entries.size > 0 %}{% assign latest = c %}{% break %}{% endif %}{% endfor %}
+{% if latest %}
 <section class="wrap home-section latest-results reveal">
   <div class="section-head">
     <div><p class="eyebrow">Latest results</p><h2>{{ latest.title }}</h2></div>
@@ -85,6 +86,7 @@ body_class: home
   </div>
   {% include gallery.html comp=latest %}
 </section>
+{% endif %}
 {% endif %}
 
 {% assign candids = site.data.candids.photos | sort: "date", "first" | reverse %}
