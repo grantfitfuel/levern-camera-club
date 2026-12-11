@@ -15,6 +15,7 @@ slides:
   - image: /images/IMG_3080.jpeg
     photographer: Deborah McPhail
     position: Centre
-  - image: /images/IMG_3100.jpeg
+  - image: /images/banner/flamingo-wide.jpg
+    phone_image: /images/IMG_3100.jpeg
     photographer: Peter Bauld
-    position: Top
+    position: Bottom

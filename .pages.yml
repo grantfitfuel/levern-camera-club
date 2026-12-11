@@ -187,6 +187,10 @@ content:
           - name: photographer
             label: Photographer's name
             type: string
+          - name: phone_image
+            label: Different photo for phones (optional)
+            description: Only if the main photo crops badly on phones. Shown whole, on black, on narrow screens.
+            type: image
           - name: position
             label: Which part to keep when cropping
             description: Top keeps more sky (best for landscapes). Centre suits most other photos.

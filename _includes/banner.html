@@ -2,9 +2,9 @@
 {% assign slides = include.slides %}
 <div class="slides">
   {% for s in slides %}
-  <figure class="slide{% if forloop.first %} is-active{% endif %}" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ slides.size }}"{% unless forloop.first %} aria-hidden="true"{% endunless %}>
+  <figure class="slide{% if forloop.first %} is-active{% endif %}{% if s.phone_image and s.phone_image != "" %} has-phone-image{% endif %}" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ slides.size }}"{% unless forloop.first %} aria-hidden="true"{% endunless %}>
     <div class="slide-backdrop" style="background-image:url('{{ s.image | relative_url }}')"></div>
-    {% case s.position %}{% when "Centre" %}{% assign op = "50% 50%" %}{% when "Bottom" %}{% assign op = "50% 100%" %}{% else %}{% assign op = "50% 0%" %}{% endcase %}<img style="object-position:{{ op }};transform-origin:{{ op }}" src="{{ s.image | relative_url }}" alt="{{ s.genre | default: 'Photograph' | escape }}{% if s.photographer %} by {{ s.photographer | escape }}{% endif %}"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async">
+    {% case s.position %}{% when "Centre" %}{% assign op = "50% 50%" %}{% when "Bottom" %}{% assign op = "50% 100%" %}{% else %}{% assign op = "50% 0%" %}{% endcase %}{% if s.phone_image and s.phone_image != "" %}<picture><source media="(max-width: 700px)" srcset="{{ s.phone_image | relative_url }}">{% endif %}<img style="object-position:{{ op }};transform-origin:{{ op }}" src="{{ s.image | relative_url }}" alt="{{ s.genre | default: 'Photograph' | escape }}{% if s.photographer %} by {{ s.photographer | escape }}{% endif %}"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async">{% if s.phone_image and s.phone_image != "" %}</picture>{% endif %}
     <figcaption>
       {% if s.photographer and s.photographer != "" %}<span class="slide-by">© {{ s.photographer }}</span>{% endif %}
     </figcaption>
