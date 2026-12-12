@@ -10,4 +10,4 @@ Levern, Beith and Gryffe Camera Clubs met at Beith Camera Club. The subjects wer
 2. Beith Camera Club, 49 points
 3. Gryffe Camera Club, 47 points
 
-All three clubs showed some great images. Well done to everyone who entered their work, and thank you to Beith Camera Club for looking after us so well as hosts.
+There were some fantastic images on display from all three clubs. Well done to everyone who submitted their work, and a special thank you to Beith Camera Club for being such welcoming hosts and looking after us so well.
