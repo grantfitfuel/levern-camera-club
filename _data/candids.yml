@@ -1,2 +1,6 @@
-intro: Behind the scenes on club outings and shoots.
-photos: []
+intro: Behind the scenes on club outings, shoots and nights out.
+photos:
+  - image: /images/christmas-dinner-2026.jpg
+    caption: Club Christmas dinner
+    place: Fereneze Golf Club
+    date: 2026-12-16
