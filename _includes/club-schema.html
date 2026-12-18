@@ -1,0 +1,46 @@
+{% comment %} Tells search engines what the club is, where it meets and when. Home page only. {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "{{ '/#club' | absolute_url }}",
+  "name": "Levern Camera Club",
+  "alternateName": "Levern CC",
+  "url": "{{ '/' | absolute_url }}",
+  "logo": "{{ site.logo | absolute_url }}",
+  "image": "{{ '/images/site/share.jpg' | absolute_url }}",
+  "description": {{ site.description | jsonify }},
+  "nonprofitStatus": "Nonprofit",
+  {% if site.data.settings.email and site.data.settings.email != "" %}"email": {{ site.data.settings.email | jsonify }},{% endif %}
+  "sameAs": [{% if site.data.settings.facebook and site.data.settings.facebook != "" %}{{ site.data.settings.facebook | jsonify }}{% endif %}],
+  "areaServed": ["Barrhead", "East Renfrewshire", "Paisley", "Glasgow"],
+  "knowsAbout": ["Photography", "Photography competitions", "Photo editing"],
+  "location": {
+    "@type": "Place",
+    "name": "Fereneze Golf Club",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Fereneze Avenue",
+      "addressLocality": "Barrhead",
+      "addressRegion": "East Renfrewshire",
+      "postalCode": "G78 1HJ",
+      "addressCountry": "GB"
+    }
+  },
+  "event": {
+    "@type": "EventSeries",
+    "name": "Levern Camera Club weekly meeting",
+    "description": "Club nights every Wednesday at 7.30pm, September to the end of May. Visitors and new members welcome.",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventSchedule": {
+      "@type": "Schedule",
+      "byDay": "https://schema.org/Wednesday",
+      "startTime": "19:30",
+      "repeatFrequency": "P1W",
+      "scheduleTimezone": "Europe/London"
+    },
+    "location": { "@type": "Place", "name": "Fereneze Golf Club", "address": "Fereneze Avenue, Barrhead G78 1HJ" },
+    "organizer": { "@id": "{{ '/#club' | absolute_url }}" }
+  }
+}
+</script>

@@ -40,7 +40,7 @@ defaults:
       path: ""
     values:
       layout: default
-      image: /images/site/levern-logo.png
+      image: /images/site/share.jpg
 
 exclude:
   - README.md
